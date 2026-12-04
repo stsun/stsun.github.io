@@ -429,6 +429,11 @@
             margin-bottom: 0.35rem;
         }
 
+        .pub-title-tail {
+            display: inline-block;
+            white-space: nowrap;
+        }
+
         .pub-authors {
             font-size: 0.95rem;
             color: var(--text);
@@ -453,7 +458,6 @@
         }
 
         .pub-note {
-            margin-top: 1rem;
             font-size: 0.85rem;
             color: var(--text-light);
         }
@@ -735,12 +739,16 @@
                     <h2 class="section-title">News</h2>
                     <ul class="news-list">
                         <li class="news-item">
+                            <span class="news-date">Dec, 2026</span>
+                            <span class="news-text">Our <em>Global Biogeochemical Cycles</em> paper is featured as a <a href="https://eos.org/research-spotlights/the-global-ocean-is-deoxygenating-why-are-some-tropical-waters-doing-the-opposite" target="_blank" rel="noopener">Research Spotlight</a> on <em>Eos</em>.</span>
+                        </li>
+                        <li class="news-item">
                             <span class="news-date">Nov, 2026</span>
                             <span class="news-text">Zhen Gao's paper, <a href="https://doi.org/10.1029/2026GB009285" target="_blank" rel="noopener">Extratropical forcing of tropical subsurface oxygenation under future warming</a>, has been published in <em>Global Biogeochemical Cycles</em>.</span>
                         </li>
                         <li class="news-item">
                             <span class="news-date">Oct, 2026</span>
-                            <span class="news-text">Our <em>AGU Advances</em> paper is featured as a <a href="https://eos.org/research-spotlights/the-ocean-circulation-that-persists-even-after-a-key-amoc-component-fails" target="_blank" rel="noopener">Research Spotlight</a> on <em>Eos</em> and in the journal.</span>
+                            <span class="news-text">Our <em>AGU Advances</em> paper is featured as a <a href="https://eos.org/research-spotlights/the-ocean-circulation-that-persists-even-after-a-key-amoc-component-fails" target="_blank" rel="noopener">Research Spotlight</a> on <em>Eos</em>.</span>
                         </li>
                         <li class="news-item">
                             <span class="news-date">Aug, 2026</span>
@@ -754,6 +762,7 @@
                 <section id="publications" class="section">
                     <div class="section-header">
                         <h2 class="section-title">Selected Publications</h2>
+                        <p class="pub-note"><sup>+</sup> Denotes authors advised by me.</p>
                         <a href="https://scholar.google.com/citations?user=IJMEC2EAAAAJ&hl=en" class="pub-link" target="_blank" rel="noopener">
                             View all publications on Google Scholar
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -765,7 +774,7 @@
                     </div>
                     <ul class="pub-list">
                         <li class="pub-item">
-                            <div class="pub-title">Extratropical forcing of tropical subsurface oxygenation under future warming</div>
+                            <div class="pub-title">Extratropical forcing of tropical subsurface oxygenation under future <span class="pub-title-tail">warming <span class="pub-badge">Research Spotlight</span></span></div>
                             <div class="pub-authors">Gao, Z.<sup>+</sup>, <strong>S. Sun</strong>, D. Sun, J. Yu, and L. Wu</div>
                             <div class="pub-venue">Global Biogeochemical Cycles, 2026</div>
                             <a href="https://doi.org/10.1029/2026GB009285" class="pub-link" target="_blank" rel="noopener" aria-label="View paper: Extratropical forcing of tropical subsurface oxygenation under future warming">
@@ -908,7 +917,6 @@
                             </a>
                         </li>
                     </ul>
-                    <p class="pub-note"><sup>+</sup> Denotes authors advised by me.</p>
                 </section>
             </div>
         </div>
